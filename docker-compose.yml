@@ -21,4 +21,3 @@ services:
 volumes:
   todo_data:
   shorturl_data:
-
