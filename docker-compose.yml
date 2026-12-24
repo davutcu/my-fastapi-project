@@ -1,5 +1,4 @@
 
-
 services:
   todo:
     build: ./todo_app
@@ -22,3 +21,4 @@ services:
 volumes:
   todo_data:
   shorturl_data:
+
